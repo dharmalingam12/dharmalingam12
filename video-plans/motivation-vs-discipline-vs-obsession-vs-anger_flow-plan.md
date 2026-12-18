@@ -1,472 +1,454 @@
-# Motivation vs Discipline vs Obsession vs Anger — Google Flow (Veo) Recreation Plan
-**Format:** 9:16 vertical · minimalist 2D stick-figure · connected ~8 s clips
-**Style tag:** Code Engine (B) / B9 — vertical stickman psychology short
+# Motivation vs Discipline vs Obsession vs Anger: Google Flow (Veo) Recreation Plan
+**Source analysed:** `Motivation_vs_Discipline_vs_Obsession_vs_Anger_animation…mp4` is 720×1280 (9:16), 30 fps, **49.0 s** long, with a stereo music track.
+**Style tag:** Code Engine (B) / B9, a vertical stickman psychology short.
+**Method:** frames were sampled at 1–6 fps across the whole video, key frames were read at full resolution, and the audio was measured (loudness per 3 s window plus a spectrogram).
+Timings are accurate to about **±0.3 s**. Items that could not be read with certainty are marked **🔍 VERIFY**.
 
 ---
 
-## ⚠️ READ FIRST — Verification status
+## 1. Reference-video analysis
 
-The reference video was **not attached** to the session that produced this plan, so it could not be watched frame by frame. This plan is built from the visual specification you wrote (black background, grey metal gym rig, pull-up bar, 4 glowing figures, small grey figures below, Day 1 / 30 / 100 / 365 / final question), plus the standard storytelling logic of this genre.
+### 1.1 What the video actually says
+Four stick figures share one pull-up bar. Three time jumps follow (Day 1 → Day 30 → Day 100 → Day 365), each shown with a live rep counter for every character.
+- **MOTIVATION** quits within **3 seconds**, sits on the ground and never returns. Its counter freezes at **8**. Over time it starts holding a phone, and it says *"NOT TODAY." → "IT'S IMPOSSIBLE." → "I'LL START TOMORROW."*
+- **ANGER** is the fastest on Day 1 (*"I'LL SHOW THEM ALL."*). On Day 30 it bursts, falls, turns grey and smokes (*"IT'S NOT FAIR."*), and its counter freezes at **2,140**. On Day 365 its line is *"BURNED OUT."*
+- **OBSESSION** begins white, turns red within seconds and never rests. It ends with the highest count (**66,357**) and says *"STILL HERE."* Red sparks rise from its hands from Day 100 onwards.
+- **DISCIPLINE** is slow and never speaks. It **drops off to rest (hands on hips) once per chapter, then climbs back up**. It ends on the bar with **16,458**.
+- The end question is ***"WHICH ONE ARE YOU?"***, and then everything fades to black.
 
-Everything below is marked like this:
+> Correction to the original brief: the "small white/grey figures in the lower section" are **not extra characters**. They are the main characters who left the bar: Motivation sitting, Discipline resting, and Anger sitting in grey. **No other figures appear in the video.**
 
-| Mark | Meaning |
-|---|---|
-| ✅ | Taken directly from your brief, so safe to use |
-| 🔍 VERIFY | A reconstruction. Check it against the reference before generating and edit the prompt if it differs |
-
-**Before generating:** play the reference once with this document open and fill in the **Verification Sheet (Section 0)**. It takes about 5 minutes and makes every prompt below match the original. The prompts are written so you only need to change the bracketed `[ ]` values.
-
----
-
-## 0. Verification Sheet (fill in from the reference)
-
-| Item | Placeholder in this plan | Your value from the reference |
+### 1.2 Master timeline (measured)
+| Time | Section | Key events |
 |---|---|---|
-| Total runtime | ~52 s (6 × 8 s + 1 × 4 s) 🔍 | |
-| Left-to-right order of characters | Motivation · Discipline · Obsession · Anger 🔍 | |
-| Starting pose | All four hanging from the bar 🔍 | |
-| Day 1 rep counters (M / D / O / A) | [12] / [5] / [10] / [15] 🔍 | |
-| Day 30: who drops out? | Motivation 🔍 | |
-| Day 30 counters | — / [8] / [25] / [20] 🔍 | |
-| Day 100: who drops out? | Anger 🔍 | |
-| Day 100 counters | — / [15] / [40] / — 🔍 | |
-| Day 365: what happens to Obsession? | Glow overheats, body cracks, falls 🔍 | |
-| Day 365 counters | — / [30] / — / — 🔍 | |
-| What the small lower figures do | Quit and walk off over time 🔍 | |
-| Final question text | "WHICH ONE ARE YOU?" 🔍 | |
-| Weather effects (rain / dust) and where they appear | Dust Day 1, rain Day 100 🔍 | |
-| Music | Dark ambient piano + low pulse 🔍 | |
+| 0.0–0.5 | Fade in from black | The whole frame (text, rig, figures) fades up together |
+| 0.5–10.4 | **DAY 1** | 2.6 s Motivation drops and sits · 3.3 s Obsession's red glow begins · 4.3 s "NOT TODAY." · 5.8–7.6 s Discipline rests · 7.0 s "I'LL SHOW THEM ALL." |
+| 10.3–10.8 | Fade to black | |
+| 10.8–13.3 | Card **"30 DAYS LATER"** | Text-only on black; the music builds into the drop at about 12.4 s |
+| 13.3–20.5 | **DAY 30** | 16.3 s Anger bursts and falls · 17.3 s "IT'S NOT FAIR." · 17–19 s Anger fades orange → grey and smokes · 18.3–20.5 s Discipline rests |
+| 20.5–21.0 | Fade to black | |
+| 21.0–23.6 | Card **"100 DAYS LATER"** | |
+| 23.6–31.6 | **DAY 100** | Rain · Motivation is holding a phone · ~25.8 s "IT'S IMPOSSIBLE." · ~27.3–29.3 s Discipline rests · red sparks above Obsession |
+| 31.6–32.0 | Fade to black | |
+| 32.0–35.0 | Card **"365 DAYS LATER"** | |
+| 35.0–48.3 | **DAY 365** | Falling snow · ~36.2 s "I'LL START TOMORROW." · ~39.5–41.5 s Discipline rests + "BURNED OUT." · ~41.8 s "STILL HERE." · ~44.6 s "WHICH ONE ARE YOU?" |
+| 48.3–49.0 | Fade to black | End |
 
----
-
-## 1. Reference-video analysis (reconstruction)
-
-### 1.1 Core concept ✅
-Four inner "drivers" are personified as stick figures training on the same pull-up bar. Over a time-lapse of one year, the video shows which driver lasts. The audience is asked to identify with one of them.
-
-### 1.2 Narrative logic 🔍 VERIFY
-| Act | Time jump | What it says |
-|---|---|---|
-| Setup | Day 1 | Everyone starts. Motivation and Anger look strongest; Discipline looks weakest. |
-| Test 1 | Day 30 | **Motivation** fades: its glow dims, it lets go of the bar and disappears. Feelings are temporary. |
-| Test 2 | Day 100 | **Anger** burns out: an explosive flare, then the orange glow turns to embers and it drops. |
-| Test 3 | Day 365 | **Obsession** overheats: the red glow intensifies until the figure cracks or collapses. Unsustainable. |
-| Resolution | Final | **Discipline** alone is still doing slow, identical reps. The counter is the highest. |
-| Question | End card | "WHICH ONE ARE YOU?" |
-
-### 1.3 Design observations ✅ (from brief) + 🔍 (details)
-- **Format:** vertical 9:16, locked-off camera, flat 2D, almost no depth except glow bloom and particle parallax.
-- **Characters:** four main stick figures with circular heads and single-stroke limbs. Colour carries meaning: white = calm or neutral, red = Obsession, orange = Anger.
-- **Environment:** near-black void; a thin grey metallic gym rig (two uprights and a horizontal pull-up bar); faint warm-yellow bokeh lights far in the background.
-- **Lower section:** smaller white or grey stick figures, read as "everyone else" or the crowd. 🔍 Verify whether they train, watch, or leave.
-- **Typography:** bold condensed sans-serif labels (names, DAY X, counters).
-- **Effects:** soft neon bloom per character, floating dust motes, rain in a darker chapter 🔍, light flicker on transitions.
-- **Pacing:** each "Day" is a chapter of about 8 s. A text card or cut marks each jump.
+### 1.3 Camera and edit language
+- **The camera is completely static** for all 49 s. There is no zoom, pan or shake.
+- The only transitions are **dips to black** (about 0.4–0.5 s out and 0.3 s in) with a centred "X DAYS LATER" title card.
+- The scene layout never changes. Only the weather layer changes: clear (Day 1/30), rain (Day 100), snow (Day 365).
 
 ---
 
 ## 2. Visual style guide
 
-### 2.1 Frame and composition (fixed for every clip)
-```
-┌──────────────────────────┐  9:16  (1080×1920)
-│   top 0–18%  : TITLE / DAY X text zone (added in edit)
-│   18–24%     : character NAME labels (added in edit)
-│   ~26%       : ════ horizontal grey pull-up bar ════
-│   26–58%     : 4 main figures hanging / pulling, evenly spaced
-│   58–66%     : rep COUNTERS under each figure (added in edit)
-│   66–70%     : thin grey floor line of the rig
-│   70–95%     : small grey/white background figures
-│   bottom 5%  : safe margin (platform UI)
-└──────────────────────────┘
-```
-- The camera is **static** in every clip. No pans, no zooms, no rotation.
-- The rig uprights sit at about 6% and 94% of the frame width. The bar spans between them.
-- Figure spacing: the centres of the four figures sit at about 20%, 40%, 60% and 80% of the frame width.
-- **Leave the text zones empty in generation.** All text is added in the edit.
-
-### 2.2 Colour palette
-| Element | Colour | Hex (suggested) |
+### 2.1 Frame map (reference 720×1280 → ×1.5 for 1080×1920)
+| Element | Position (720×1280) | 1080×1920 |
 |---|---|---|
-| Background | Near-black, slight blue-grey lift | `#07080A` → `#0D0F12` vignette |
-| Rig / bar | Brushed grey metal, thin highlight | `#6E7378` body, `#B8BDC2` highlight |
-| Motivation | Bright white, strong soft bloom | `#FFFFFF`, glow `#FFFFFF` 60% |
-| Discipline | Clean white, tight steady glow | `#F2F2F2`, glow `#E8EEF5` 30% |
-| Obsession | Neon red | `#FF2A2A`, glow `#FF0000` 70% |
-| Anger | Neon orange | `#FF7A1A`, glow `#FF5A00` 70% |
-| Background figures | Dim grey or white | `#8A8F94` at 60–80% opacity |
-| Bokeh lights | Warm yellow | `#F5C15A` at 15–25% opacity, blurred |
+| "DAY X" title | centred, baseline y≈145, cap height ≈65 px | y≈218, cap ≈98 px |
+| Counter labels | y≈195; x centres 110 / 260 / 410 / 560 | y≈292; x 165 / 390 / 615 / 840 |
+| Counter numbers | y≈237, ≈40 px tall | y≈355, ≈60 px |
+| Pull-up bar | y≈545, x 15 → 705, thin grey | y≈818, x 22 → 1058 |
+| Side posts | x≈22 and x≈697, down to the ground | x≈33 / 1046 |
+| Lamp posts | x≈90 and x≈630, lamp heads at y≈670 | x≈135 / 945, y≈1005 |
+| Hill silhouettes | y≈780–860, very dark grey | y≈1170–1290 |
+| Top rail of the chain-link fence | y≈858; vertical fence posts at x≈210 / 390 / 570 | y≈1287 |
+| Ground line | y≈1052 | y≈1578 |
+| Below ground | flat black | flat black |
+| Small wall/step | far left edge, x 0–20, y 832–1052 | x 0–30 |
 
-### 2.3 Lighting rules
-- The only key light comes from the characters' own glow. Each figure casts a faint coloured spill onto the bar above it.
-- Background bokeh stays dim and out of focus and never competes with the figures.
-- There are no hard shadows on the ground. At most, a faint soft glow pool on the floor line below each figure.
+Hanging figures' hands are on the bar. Their centres are at **x 110 (Motivation), 260 (Discipline), 410 (Obsession) and 560 (Anger)**. Anger's slot sits left of the right post, so there is free space to the right of Anger.
 
-### 2.4 Typography (edit only)
-- Font: **Bebas Neue**, **Anton** or **Oswald Bold** (condensed, all caps). 🔍 Match to the reference.
-- Names: white, 46–56 px at 1080 w, letter-spacing +40.
-- DAY X: white, 120–150 px, centred in the top zone.
-- Counters: monospaced digits, coloured to match each character.
+### 2.2 Colour palette (sampled by eye from the frames)
+| Element | Colour |
+|---|---|
+| Background | near-black charcoal `#0E0E11`, slightly lighter behind the rig |
+| Rig, bar, fence | mid-grey `#6B6E73`, fence mesh `#2A2C30` |
+| Lamp glow | warm amber `#F0A64A` soft cones, about 25% opacity |
+| Hills | `#1A1B1E` |
+| Motivation / Discipline | pure white `#FFFFFF`, faint white bloom |
+| Obsession | white core + red neon outline `#FF2E2E` on its arms and head, red sparks |
+| Anger | white-hot core + orange neon outline `#FF8A1E` on its whole body, ember particles |
+| Burned-out Anger | flat grey `#8A8A8A`, no glow, dark-grey smoke puffs `#3A3A3D` |
+| Motivation's phone | small blue rectangle `#3B7DD8` held at its chest (from Day 100) |
+| Rain | thin light-grey diagonal streaks, about 30% opacity, over the whole frame |
+| Snow | small white dots of mixed sizes, falling slowly over the whole frame |
+
+### 2.3 Typography
+- Font: **bold condensed sans, all caps**. The closest free matches are **Oswald SemiBold/Bold** (the best match) and Bebas Neue.
+- "DAY X": off-white `#EDEDED` with a soft white outer glow.
+- Labels: small, wide-tracked caps. MOTIVATION and DISCIPLINE are light grey `#D0D0D0`, OBSESSION is red `#FF3B3B`, ANGER is orange `#FF8A1E`.
+- Numbers: Motivation and Discipline are white; Obsession is pale pink `#FFB3B3`; Anger is pale orange `#FFC27A`. Each has a soft glow and comma thousands separators.
+- Captions: small bold caps, white, with the **last word coloured**. Motivation's lines use yellow `#F2C94C`, Anger's lines orange, Obsession's line red.
 
 ---
 
 ## 3. Character consistency guide
 
-> You are building the characters in Flow yourself. Use these as the **reference descriptions** to attach to each character's Ingredient so all generations agree.
+Use these as the reference descriptions for the characters you build in Flow.
 
-### Shared skeleton (all 4 main figures, identical)
-- The head is a perfect circle outline, **not filled**, with a diameter equal to about 22% of body height.
-- Body: one straight torso line, two arm lines, two leg lines. Elbows and knees bend, with no visible joints or hands or feet; the line ends are rounded.
-- Line thickness: uniform, about 1.2% of frame width (≈13 px at 1080 w). The same weight applies to the head outline.
-- Height: hanging figure from hand to foot ≈ 30% of frame height.
-- No face, no clothes, no muscles, no gradients on the strokes. The line is solid colour plus outer glow.
+### Shared skeleton (all four figures)
+- **Head:** a **solid filled white circle**, diameter ≈ 50 px at 720 w (≈7% of frame width).
+- **Body:** one straight torso line; two arm lines with soft elbow bends; two long legs that hang **close together** and taper to pointed feet, with slightly bent knees.
+- **Line weight:** ≈ 13 px at 720 w (≈ 1.8% of width), with rounded caps, uniform on all four.
+- **Hanging height:** hands to feet ≈ 370 px (≈ 29% of frame height).
+- No face, no clothes, no hands or feet details.
 
-### Per-character identity
-| Character | Colour | Glow behaviour | Movement personality |
-|---|---|---|---|
-| **MOTIVATION** | Bright white | Large soft bloom, sparkle particles. **Fades over time** | Fast, bouncy, enthusiastic early reps; later slows, slumps, lets go |
-| **DISCIPLINE** | White (slightly cooler, calmer) | Tight, constant glow; **never changes** | Slow, identical, metronomic reps with perfect form, the same tempo in every clip |
-| **OBSESSION** | Red | Glow **grows** stronger and hotter over time; heat shimmer, red sparks | Relentless, jerky, never rests; trembling arms later |
-| **ANGER** | Orange | **Flares** in bursts, ember particles; burns out to dull ash grey | Explosive kipping reps, shaking the bar, then sudden collapse |
+### Per-character design and behaviour
+| | MOTIVATION | DISCIPLINE | OBSESSION | ANGER |
+|---|---|---|---|---|
+| Slot | 1 (x 110) | 2 (x 260) | 3 (x 410) | 4 (x 560) |
+| Look | Plain white | Plain white | White + red neon outline (arms/head), from 3.3 s | White core + full-body orange neon, embers |
+| Tempo | ~2 quick reps, then quits at 2.6 s | Slow, steady: ≈1 rep/s Day 1, about 0.5 rep/s later | Fast and continuous: ≈2.7 reps/s Day 1, about 1.3 rep/s later | Fastest: ≈8 reps/s Day 1 (counter-driven), explosive |
+| Rest | Sits cross-legged permanently from 2.9 s | **Drops once per chapter, stands hands on hips about 2 s, jumps back up** | Never rests | Never rests until it bursts on Day 30 |
+| Later state | Day 100+: holding a blue phone in its lap | Unchanged throughout | From Day 100: red sparks above hands | Day 30+: sits in slot 4, grey, smoking |
+| Caption | NOT TODAY. / IT'S IMPOSSIBLE. / I'LL START TOMORROW. | *(none)* | STILL HERE. | I'LL SHOW THEM ALL. / IT'S NOT FAIR. / BURNED OUT. |
 
-### Background figures
-- About 4–8 small figures at roughly 40% of the main figures' size, line weight ≈ 0.7%, grey `#8A8F94`, no glow.
-- 🔍 VERIFY their role. The default here: they stand or train at the start and leave one by one at each time jump, so that by Day 365 the area is empty.
+### Ground poses
+- **Motivation sitting:** cross-legged on the ground under slot 1 (x≈110, head y≈935), facing the viewer, arms resting on its knees. Later it holds a blue phone at its chest.
+- **Discipline resting:** standing on the ground under slot 2 (x≈260), feet apart, hands on hips, upright. It stays on the ground for about 2 s, then jumps and grabs the bar again.
+- **Anger burned out:** cross-legged on the ground under slot 4 (x≈560), head slightly lowered, flat grey with no glow. Two or three dark-grey smoke puffs rise slowly from it in a continuous loop.
 
 ### Consistency rules
-1. Each figure keeps the same slot (20/40/60/80%) in every clip. A figure that drops out leaves its slot **empty**; the others do not move over.
-2. The colour of a figure never changes, except for the scripted fading of Motivation and the burning out of Anger.
-3. The bar, the rig and the background are identical in every clip. Use the same **start frame** taken from the last frame of the previous clip.
+1. The slots never change. Nobody slides over to fill an empty slot.
+2. The rig, the lamps, the hills and the fence are identical in every shot.
+3. Glows are colour-coded and never swap: Obsession red, Anger orange (until it turns grey), Motivation and Discipline plain white.
 
 ---
 
 ## 4. Chronological storyboard
 
-> Timestamps assume 7 clips (about 52 s). 🔍 Re-time to the reference.
+### SCENE 1: DAY 1, part A (00:00–08:00)
+1. **Start frame:** black. By 0.5 s the full scene has faded in: all four figures hanging in slots 1–4, Anger already glowing orange, the other three plain white.
+2. **Positions:** slots 1/2/3/4 on the bar; the ground is empty.
+3. **Actions:**
+   - Everyone starts pull-ups. Anger is the fastest, with sparks.
+   - **At 2.6 s Motivation lets go**, drops with its arms still raised, and lands sitting cross-legged under slot 1 (by 2.9 s).
+   - **From 3.3 s** a red neon outline grows on Obsession's arms and head.
+   - **At about 5.8 s Discipline lets go**, lands standing, and puts its hands on its hips to rest.
+   - **At about 7.5 s** Discipline jumps back to the bar.
+4. **Emotion:** Motivation gives up immediately; Anger is furious; Obsession is locked in; Discipline is calm.
+5. **Background and lighting:** two amber lamp cones; clear air; faint embers above Anger.
+6. **Camera:** static.
+7. **Animation and transitions:** snappy pull-ups; Motivation's drop has a small bounce on landing.
+8. **End frame:** Discipline is back on the bar; Obsession and Anger are mid-rep; Motivation sits.
+9. **Next:** continuous.
 
-### SCENE 1: Opening / Day 1 setup (00:00–00:08)
-1. **Start frame:** an empty black frame. The grey rig fades in from 0%, with the bar catching a thin highlight sweep from left to right.
-2. **Positions:** the four figures stand under the bar in slots 20/40/60/80%. Small grey figures stand scattered in the lower area.
-3. **Actions:** each figure's glow switches on in turn, from left to right (white, white, red, orange) with a soft flicker. All four jump up and grab the bar together and hang.
-4. **Emotion:** neutral and ready. Motivation bounces slightly with excitement; Anger's shoulders are tense.
-5. **Background:** warm bokeh fades in at 15%. Light dust motes drift.
-6. **Camera:** locked.
-7. **Animation:** glow ignition is a quick flash then settles; the jump to the bar uses anticipation (crouch) then snap.
-8. **End frame:** all four hang still from the bar, arms straight.
-9. **Leads to:** the reps begin.
+### SCENE 2: DAY 1, part B (08:00–10:40) → fade out
+- Discipline, Obsession and Anger keep doing reps; Motivation sits. "I'LL SHOW THEM ALL." is on screen above Anger.
+- 10.3–10.8 s: the whole frame dips to black.
 
-### SCENE 2: Day 1 reps (00:08–00:16)
-1. **Start:** the end frame of Scene 1.
-2. **Positions:** unchanged.
-3. **Actions:** all four do pull-ups at different tempos. Motivation is fast and bouncy, Discipline slow and even, Obsession fast and precise, Anger explosive and kipping so the bar shakes. Lower figures do small reps or watch.
-4. **Emotion:** high energy from everyone; Discipline is calm.
-5. **Background:** dust motes; brief glow spikes on each rep.
-6. **Camera:** locked.
-7. **Animation:** glow pulses at the top of each rep.
-8. **End:** all four are back in a dead hang. A short light flicker suggests a time cut.
-9. **Leads to:** DAY 30.
+### CARD 1: "30 DAYS LATER" (10:80–13:30)
+- Centred white wide-tracked text with a short thin underline, fading in and out on black. The music drops into its full section at about 12.4 s.
 
-### SCENE 3: Day 30 — Motivation fades (00:16–00:24)
-1. **Start:** the same frame; the background is slightly darker. 🔍 One or two lower figures are already gone.
-2. **Positions:** all four on the bar.
-3. **Actions:** Discipline repeats its exact Day-1 rhythm. Obsession speeds up. Anger is still strong. Motivation does one slow rep, then hangs, sags, and its glow dims to about 20%. Its hands slip off the bar, it drops softly to the floor, and it dissolves into white particles that drift up and vanish.
-4. **Emotion:** Motivation is tired and disappointed; the others keep going.
-5. **Background:** fewer bokeh lights.
-6. **Camera:** locked.
-7. **Animation:** Motivation's dissolve uses the particles of its own glow.
-8. **End:** slot 20% is empty. The other three are mid-hang.
-9. **Leads to:** DAY 100.
+### SCENE 3: DAY 30 (13:30–20:50)
+1. **Start:** fade-up. Slots 2/3/4 are on the bar; Motivation sits under slot 1 (no phone yet).
+2. **Actions:**
+   - At **≈16.3 s Anger bursts**: it flares, throws a shower of embers and drops off the bar in a spread-limbed pose.
+   - It lands sitting under slot 4, and its orange glow decays to **flat grey by about 19 s**. Dark smoke puffs start rising from it at about 17 s.
+   - At **≈18.3 s** Discipline drops and rests, hands on hips.
+   - Obsession continues alone on the bar.
+3. **Captions:** "IT'S NOT FAIR." appears to the left of Anger from 17.3 s.
+4. **End:** only Obsession is on the bar; Discipline stands; Motivation and grey Anger sit. The frame dips to black at 20.5 s while Discipline is still standing.
 
-### SCENE 4: Day 100 — Anger burns out (00:24–00:32)
-1. **Start:** slot 1 empty, three figures hanging. 🔍 Light rain starts falling in the background.
-2. **Actions:** Anger does three violent reps; the glow flares to its maximum and throws embers. On the fourth rep it stalls halfway, the glow collapses to dull grey ash, it lets go and falls, and it crumbles into grey ash that settles. Discipline keeps its steady tempo, unaffected. Obsession's red glow grows hotter, its arms trembling slightly.
-3. **Emotion:** Anger is rage, then exhaustion. Discipline is calm. Obsession is strained.
-4. **Background:** thin diagonal rain streaks catching faint rim light; most lower figures are gone.
-5. **Camera:** locked. A small screen shake (2–4 px) on Anger's last flare can be added **in the edit only**.
-6. **End:** slots 1 and 4 empty; Discipline and Obsession hang.
-7. **Leads to:** DAY 365.
+### CARD 2: "100 DAYS LATER" (21:00–23:60)
 
-### SCENE 5: Day 365 — Obsession overheats (00:32–00:40)
-1. **Start:** two figures. The rain stops; the air is still, with heavy dust.
-2. **Actions:** Obsession does frantic reps; the red glow intensifies to a white-hot core with red edges, heat shimmer rises, and red cracks or sparks run down its limbs. Its body shakes, and it does one last rep as it burns too bright. The glow then pops into a burst of red sparks, the figure falls, and it fades to a dim red outline on the floor before disappearing. Discipline does the same slow rep it did on Day 1, with no change in glow.
-3. **Emotion:** Obsession is desperate and consumed. Discipline is unchanged.
-4. **End:** only Discipline is on the bar (slot 40%). The lower area is empty.
-5. **Leads to:** the final reveal.
+### SCENE 4: DAY 100 (23:60–31:60)
+1. **Start:** fade-up with **rain** over the whole frame. Discipline and Obsession are on the bar. Motivation sits with a **blue phone**. Anger sits grey, smoking.
+2. **Actions:**
+   - Discipline does slow reps. Obsession does fast reps with tiny red sparks rising above its hands.
+   - At about 27.3 s Discipline drops and rests, then remounts at about 29.3 s.
+3. **Captions:** "IT'S IMPOSSIBLE." above Motivation from about 25.8 s.
+4. **End:** both figures on the bar; dip to black at about 31.6 s.
 
-### SCENE 6: Final — Discipline remains (00:40–00:48)
-1. **Start:** Discipline alone in a dead hang. The black is deeper, and the bokeh returns softly.
-2. **Actions:** Discipline does 2–3 slow, perfect pull-ups at its signature tempo. At the top of the last rep its glow brightens gently (not a flare: a steady swell to about 130%), and it holds the chin above the bar for one beat.
-3. **Emotion:** quiet strength.
-4. **Camera:** locked. Do **not** push in. If you want emphasis, use a slow 103% scale in the edit only.
-5. **End:** Discipline holds at the top of the rep, glowing steadily.
+### CARD 3: "365 DAYS LATER" (32:00–35:00)
 
-### SCENE 7: End card (00:48–00:52, about 4 s)
-1. **Start:** the end of Scene 6.
-2. **Actions:** Discipline lowers to a dead hang and stays still. Everything except Discipline's glow dims to 40%.
-3. **End:** a still frame for the question text added in the edit.
+### SCENE 5: DAY 365, part A (35:00–43:00)
+1. **Start:** fade-up with **falling snow** in place of the rain. The layout is the same as at Day 100.
+2. **Actions:**
+   - Both figures do reps.
+   - At about 39.5 s Discipline drops and rests (hands on hips), then remounts at about 41.5 s.
+   - Obsession never stops; its sparks continue.
+3. **Captions:** "I'LL START TOMORROW." at about 36.2–39.8 s (Motivation). "BURNED OUT." at about 39.5–42.0 s (beside Anger). "STILL HERE." at about 41.8 s (above Obsession).
+
+### SCENE 6: DAY 365, part B, the question (43:00–49:00)
+- Both figures keep doing reps.
+- At about 44.6 s "STILL HERE." is replaced by **"WHICH ONE ARE YOU?"**, centred above the bar.
+- At 48.3 s the whole frame fades to black (fully black by 49.0 s).
 
 ---
 
-## 5. Google Flow prompts (generation order)
+## 5. Google Flow prompts (in generation order)
 
-### How to generate in Flow
-1. Create a project and set **aspect ratio 9:16**.
-2. Add your four character Ingredients (plus the rig/background Ingredient, if you made one).
-3. Clip 1: use **Ingredients to Video** with all four characters plus the environment.
-4. Clips 2–7: use **Frames to Video** with the **last frame of the previous clip as the start frame**, or use **Extend** in Scenebuilder. Keep the ingredients attached.
-5. Paste the **Global style block** in front of every clip prompt. It is the same each time and keeps the style locked.
+### Workflow
+- **Generated in Flow (6 clips):** F1–F6 below. **Built in the editor:** all text, counters, the three "DAYS LATER" cards and the fades to black.
+- Set the Flow project to **9:16**. Attach your four character Ingredients (plus an environment Ingredient if you have one).
+- **F1:** use Ingredients to Video.
+- **F2:** use **Extend** from F1.
+- **F3, F4, F5:** each starts a **new chapter**, so make a start frame first. Take the last frame of the previous chapter and edit it to the new state (Motivation's phone, grey Anger, rain/snow) with Flow's image editing or Photoshop. Then use **Frames to Video**.
+- **F6:** use **Extend** from F5.
+- Paste the **Global style block** at the top of every prompt.
 
-### 🔒 GLOBAL STYLE BLOCK (paste at the top of every prompt)
+### 🔒 GLOBAL STYLE BLOCK
 ```
-Vertical 9:16 minimalist 2D stick-figure animation, flat vector line art, completely static locked-off camera, no camera movement. Nearly black background (#07080A) with a subtle dark vignette. A thin brushed grey metallic gym pull-up rig: two slim vertical posts near the left and right edges of the frame and one horizontal pull-up bar across the upper third of the frame. Very faint, heavily blurred warm-yellow bokeh lights far in the background. Four main stick figures of identical proportions and identical uniform line thickness, circular outlined heads, no faces, no clothing, rounded line ends, evenly spaced under the bar at 20%, 40%, 60% and 80% of the frame width, left to right: MOTIVATION (bright white with a large soft white glow), DISCIPLINE (clean cool white with a tight steady glow), OBSESSION (neon red with red glow), ANGER (neon orange with orange glow). Each figure's glow lightly illuminates the bar above it. Smaller dim grey stick figures without glow in the lower part of the frame. Fine floating dust particles. Clean, smooth, frame-consistent animation. No text, no letters, no numbers on screen.
+Vertical 9:16 flat 2D minimalist stick-figure animation, clean vector look, completely static locked-off camera for the entire shot, no zoom, no pan, no shake. Night scene on a near-black charcoal background. A thin grey metal outdoor pull-up rig: one long horizontal pull-up bar across the middle of the frame, a slim vertical post at the far left and far right edges, a grey chain-link fence panel along the lower part of the rig, a flat ground line below it and pure black below the ground. Two thin street-lamp posts inside the rig, left and right, each with a small warm amber lamp casting a soft orange light cone. Very dark low hill silhouettes behind the fence. All stick figures share identical proportions: solid filled white circle heads, thick uniform white limb lines with rounded ends, long legs hanging close together, no faces, no clothes. Four positions on the bar, evenly spaced from the left: position 1 MOTIVATION (plain white), position 2 DISCIPLINE (plain white), position 3 OBSESSION (white with a glowing red neon outline on its arms and head), position 4 ANGER (white-hot core with a full-body glowing orange neon outline and drifting orange embers). Characters never change positions. Smooth, readable, frame-consistent motion. No text, no letters, no numbers anywhere in the image.
+```
+
+### Shared negative prompt (attach to every clip)
+```
+camera movement, zoom, pan, dolly, camera shake, 3D, realistic people, faces, eyes, mouths, clothing, muscles, hands with fingers, cartoon mascot style, outline-only hollow heads, extra characters, crowd, audience, text, letters, numbers, subtitles, logos, watermark, daylight, bright sky, colour swaps between characters, characters changing size, characters sliding to other positions, extra limbs, merged figures, flickering background, changing rig layout
 ```
 
 ---
 
-### CLIP 1: 00:00–00:08 · Opening / Day 1 setup
-**B. Purpose:** introduce the world and the four drivers on equal footing.
+### F1: 00:00–00:08 · DAY 1, part A
+**B. Story purpose:** introduce all four and show Motivation quitting almost at once.
 
-**C. Flow prompt:**
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-The shot opens on pure black. Over the first second the grey metal pull-up rig fades in, and a thin silver highlight slides along the horizontal bar from left to right. The four main stick figures stand on the floor line directly beneath the bar in their fixed positions; the small grey figures stand scattered in the lower portion of the frame. One at a time from left to right, each main figure's glow switches on with a brief soft flicker: MOTIVATION ignites bright white with sparkling particles, DISCIPLINE ignites a calm, steady cool white, OBSESSION ignites neon red, ANGER ignites neon orange with a few drifting embers. MOTIVATION bounces lightly on its feet with excitement; ANGER's shoulders hunch with tension; DISCIPLINE stands perfectly still; OBSESSION stares up at the bar. At about the six-second mark all four crouch slightly, then jump together and grab the bar with both hands, swing gently once, and settle into a still dead hang with arms fully straight. Warm background bokeh slowly fades up to a faint glow. Dust motes drift slowly upward. The final frame shows all four figures hanging motionless from the bar, evenly spaced, glows steady.
+Start frame: all four stick figures hang from the pull-up bar in their four positions, arms up, legs hanging straight; ANGER already glows orange with embers; MOTIVATION, DISCIPLINE and OBSESSION are plain white with no glow; the ground is empty. Everyone begins doing pull-ups at once. ANGER does extremely fast, explosive pull-ups, embers spraying from its body. MOTIVATION does two quick eager pull-ups, then at about the 2.5-second mark it lets go of the bar, drops straight down with its arms still raised, lands on the ground below its position with a small bounce and settles sitting cross-legged facing the viewer, arms resting on its knees, and stays seated for the rest of the shot. From about the 3-second mark a glowing red neon outline gradually appears around OBSESSION's arms and head and grows stronger while it keeps doing fast, continuous pull-ups without pausing. DISCIPLINE does slow, steady, controlled pull-ups; at about the 6-second mark it lets go, drops and lands standing on the ground below its position with feet apart and both hands on its hips, resting calmly and breathing, then at about the 7.5-second mark it jumps up and grabs the bar again. The two amber street lamps glow softly. End frame: DISCIPLINE, OBSESSION (red-outlined) and ANGER (orange) hanging from the bar mid-rep; MOTIVATION sitting cross-legged on the ground at the left.
 ```
-**D. Camera/animation:** locked camera. Glow ignitions about 0.4 s apart; the jump uses anticipation (a 3-frame crouch) and a small overshoot swing.
-**E. Continuity:** this clip establishes the slots, bar height, glow sizes and lower figures used in every later clip.
-**F. Negative prompt:**
-```
-camera movement, zoom, pan, dolly, rotation, 3D, realistic humans, faces, eyes, clothing, muscles, cartoon style, thick outlines, colour gradients on limbs, extra characters, text, letters, numbers, logos, watermark, bright background, daylight, floor texture, characters changing size, characters swapping positions, extra limbs, morphing heads
-```
-**G. Previous connection:** none (first clip).
+**D. Camera and animation:** locked off. Snappy rep timing: Anger about 3× faster than Obsession, Obsession about 2–3× faster than Discipline. Motivation's drop is a quick fall with a small squash on landing.
+**E. Continuity:** this clip establishes the slots and the sitting pose used for the rest of the video.
+**F. Negative:** shared negative + `Motivation climbing back, Obsession turning orange, Discipline glowing`.
+**G. Previous connection:** none. In the edit, it fades in from black over 0.5 s.
 
 ---
 
-### CLIP 2: 00:08–00:16 · Day 1 reps
-**B. Purpose:** show four personalities through four ways of doing the same exercise.
+### F2: 00:08–00:10.4 · DAY 1, part B (Extend F1; keep the first ~2.5 s)
+**B. Story purpose:** let the Day 1 state breathe before the first time jump.
 
-**C. Flow prompt:**
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-Start frame: all four main figures hanging still from the bar, exactly as in the previous shot. They begin doing pull-ups at different rhythms. MOTIVATION pulls up fast and bouncy with big energetic swings, its bright white glow pulsing larger at the top of every rep and throwing small sparkles. DISCIPLINE pulls up slowly and smoothly, about one rep every two seconds, perfect straight-body form, chin just over the bar, controlled descent, glow perfectly constant. OBSESSION pulls up quickly and precisely without any pause, its red glow pulsing on each rep. ANGER does explosive kipping pull-ups, legs swinging hard, slamming up so that the bar visibly vibrates, orange embers flying off its body. The small grey figures in the lower area do small slow movements or watch. Dust particles drift. In the last second all four return to a still dead hang, and the whole frame dips briefly in brightness as if a moment of time has passed. End frame: all four hanging still, arms straight.
+Continue exactly from the previous shot. MOTIVATION stays sitting cross-legged on the ground at the left, motionless. DISCIPLINE, OBSESSION and ANGER all keep doing pull-ups on the bar: DISCIPLINE slow and steady, OBSESSION fast and continuous with its red neon outline, ANGER extremely fast and explosive with orange embers flying upward. Nobody leaves the bar. Lighting and layout unchanged. End frame: the same three figures on the bar, MOTIVATION seated.
 ```
-**D. Camera/animation:** locked. Each figure's tempo must stay **distinct** and readable. The bar vibrates only from Anger's slot.
-**E. Continuity:** same slots and glow sizes as the end of Clip 1. Discipline's tempo set here (1 rep per 2 s) is its **signature** for every later clip.
-**F. Negative prompt:** *(same as Clip 1)* `+ synchronized movement, all figures moving identically, figures letting go of the bar, figures leaving frame`
-**G. Previous connection:** start frame = last frame of Clip 1 (all four dead-hanging).
+**D.** Locked off. **E.** Keep F1's rep tempos. **F.** Shared negative. **G.** Extend directly from F1's last frame. In the edit, dip to black at 10.3–10.8 s.
 
 ---
 
-### CLIP 3: 00:16–00:24 · Day 30, Motivation fades
-**B. Purpose:** a feeling is temporary, so Motivation quits.
+### F3: 00:13.3–00:20.5 · DAY 30 (Frames to Video; use ~7.2 s)
+**B. Story purpose:** Anger burns out.
 
-**C. Flow prompt:**
+**Start frame to prepare:** F2's last frame, unchanged.
+
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-Start frame: all four main figures hanging from the bar; the background is slightly darker and fewer warm bokeh lights are visible; two of the small grey figures in the lower area have disappeared. DISCIPLINE continues its slow, identical pull-ups, one rep every two seconds, glow unchanged. OBSESSION's pull-ups are faster than before and its red glow is slightly larger. ANGER keeps doing explosive kipping pull-ups with orange embers. MOTIVATION, on the far left, manages one slow heavy pull-up, then hangs with its body sagging and its head drooping forward. Its white glow dims steadily from bright to faint. Its fingers slip, it drops softly to the floor, its shoulders slump, and its body dissolves upward into drifting white light particles that fade into the darkness. Its position under the bar is left empty. End frame: an empty space at the far left; DISCIPLINE, OBSESSION and ANGER hanging from the bar.
+Start frame: DISCIPLINE (plain white), OBSESSION (red neon outline) and ANGER (orange neon, embers) hang from the bar in positions 2, 3 and 4; position 1 on the bar is empty; MOTIVATION sits cross-legged on the ground below position 1. All three on the bar do pull-ups: DISCIPLINE slow and steady, OBSESSION fast and continuous, ANGER violently fast. At about the 3-second mark ANGER flares brighter, throws a burst of orange embers and loses its grip; it falls from the bar with arms and legs spread wide, glowing orange, and lands sitting cross-legged on the ground below position 4. Over the next two seconds its orange glow fades away completely and its whole body turns flat dull grey with no glow; slow dark-grey smoke puffs begin rising from it and keep rising. At about the 5-second mark DISCIPLINE lets go, lands standing below position 2 with both hands on its hips, resting calmly, and stays standing until the end of the shot. OBSESSION keeps doing fast pull-ups alone on the bar without stopping. End frame: only OBSESSION on the bar; DISCIPLINE standing hands-on-hips; MOTIVATION seated on the left; grey smoking ANGER seated on the right.
 ```
-**D. Camera/animation:** locked. The dissolve takes about 2 s; the particles rise slowly and do not cover other figures.
-**E. Continuity:** the other three stay in their 40/60/80% slots and must **not** move over to fill the gap.
-**F. Negative prompt:** *(Clip 1 list)* `+ Motivation reappearing, other figures shifting position, explosion, fire on Motivation, Motivation changing colour`
-**G. Previous connection:** start = last frame of Clip 2, darkened by about 10% in the scene description.
+**D.** Locked off. The fall should be fast; the colour drain orange → grey takes about 2 s. The smoke loops gently upward.
+**E.** Anger stays **grey and seated in slot 4 for the rest of the video.**
+**F.** Shared negative + `fire, explosion filling the frame, Anger disappearing, Anger staying orange`.
+**G.** Fade up from black in the edit at 13.3 s. The dip to black at 20.5 s happens while Discipline is still standing.
 
 ---
 
-### CLIP 4: 00:24–00:32 · Day 100, Anger burns out
-**B. Purpose:** rage is explosive but runs out.
+### F4: 00:23.6–00:31.6 · DAY 100 (Frames to Video, 8 s)
+**B. Story purpose:** time passes; Motivation is distracted and only two remain.
 
-**C. Flow prompt:**
+**Start frame to prepare:** F3's last frame with: Discipline back on the bar in slot 2; a **small blue phone** in Motivation's hands at its chest; rain over the whole frame.
+
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-Start frame: the far-left position is empty; DISCIPLINE, OBSESSION and ANGER hang from the bar. Thin, faint diagonal rain streaks begin falling in the dark background, catching tiny glints of light. Most of the small grey figures in the lower area are now gone. ANGER, on the far right, does three violent, explosive pull-ups; with each one its orange glow flares brighter and larger and it throws showers of glowing embers, the bar vibrating. On the fourth pull-up it stalls halfway up, trembling. Its orange glow collapses from bright orange to dull grey within one second, its body turns ash-grey, its hands release, and it falls to the floor, where it crumbles into grey ash flakes that settle and fade. DISCIPLINE continues its slow identical rhythm, one rep every two seconds, completely unaffected. OBSESSION keeps pulling up; its red glow is now noticeably hotter and its arms tremble slightly. End frame: only DISCIPLINE and OBSESSION hang from the bar, in the second and third positions; the first and fourth positions are empty; light rain continues.
+Rainy night: thin light-grey diagonal rain streaks fall continuously over the whole frame. Start frame: DISCIPLINE (plain white) and OBSESSION (red neon outline) hang from the bar in positions 2 and 3; positions 1 and 4 on the bar are empty. MOTIVATION sits cross-legged on the ground below position 1, holding a small glowing blue phone at its chest and looking down at it, completely still. ANGER sits cross-legged on the ground below position 4, flat dull grey with no glow, dark-grey smoke puffs slowly rising from it. DISCIPLINE does slow, steady pull-ups. OBSESSION does fast, continuous pull-ups, and tiny red sparks drift upward from its hands at the top of the bar. At about the 3.5-second mark DISCIPLINE lets go, lands standing below position 2 with its hands on its hips, rests calmly for about two seconds, then jumps back up and grabs the bar again. OBSESSION never stops. End frame: DISCIPLINE and OBSESSION both hanging from the bar, rain still falling, MOTIVATION with phone and grey smoking ANGER seated.
 ```
-**D. Camera/animation:** locked; do not ask for camera shake (add it in the edit). The flare-to-ash collapse should feel like a fire going out.
-**E. Continuity:** the empty slot 1 stays empty. Discipline's tempo matches Clip 2.
-**F. Negative prompt:** *(Clip 1 list)* `+ heavy storm, lightning, puddles, wet reflections on characters, Anger turning red, Motivation reappearing, figures sliding sideways`
-**G. Previous connection:** start = last frame of Clip 3 with rain added.
+**D.** Locked off; constant rain speed.
+**E.** The phone stays in Motivation's hands from now on. Anger's smoke continues.
+**F.** Shared negative + `puddles, splashes, lightning, umbrellas, wet reflections`.
+**G.** Fade up from black at 23.6 s; dip to black at 31.6 s.
 
 ---
 
-### CLIP 5: 00:32–00:40 · Day 365, Obsession overheats
-**B. Purpose:** obsession burns too hot to last.
+### F5: 00:35.0–00:43.0 · DAY 365, part A (Frames to Video, 8 s)
+**B. Story purpose:** a year later, both remain; Discipline still rests and returns.
 
-**C. Flow prompt:**
+**Start frame to prepare:** F4's last frame with the rain replaced by **falling snow**.
+
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-Start frame: only DISCIPLINE (second position) and OBSESSION (third position) hang from the bar; the rain has stopped; the air is still and filled with slow, heavy dust particles; the lower area of the frame is completely empty. OBSESSION pulls up frantically, faster and faster; its red glow intensifies into a white-hot core with red edges, heat shimmer rises above it, and thin glowing red cracks spread along its arms and legs while red sparks spit from its body. It shakes violently through one final pull-up, then its glow bursts into a shower of red sparks; the figure drops from the bar, lands as a dim red outline on the floor, and fades out completely. Throughout, DISCIPLINE performs the same slow, controlled pull-up it has always done, one rep every two seconds, its cool white glow perfectly constant and calm. End frame: DISCIPLINE alone hanging from the bar in the second position; every other position empty.
+Snowy night: small white snow dots of mixed sizes fall slowly and continuously over the whole frame. Start frame: DISCIPLINE (plain white) and OBSESSION (red neon outline) hang from the bar in positions 2 and 3; positions 1 and 4 on the bar are empty. MOTIVATION sits cross-legged below position 1 holding a small blue phone at its chest, motionless. ANGER sits cross-legged below position 4, flat grey, slow dark-grey smoke puffs rising from it. DISCIPLINE does slow, steady pull-ups. OBSESSION does fast, relentless pull-ups with tiny red sparks rising from its hands. At about the 4.5-second mark DISCIPLINE lets go, lands standing below position 2 with both hands on its hips, rests calmly for about two seconds, then jumps back up and grabs the bar again. End frame: DISCIPLINE and OBSESSION both doing pull-ups on the bar, snow falling, the two seated figures unchanged.
 ```
-**D. Camera/animation:** locked. The overheat builds over about 5 s; the spark burst lasts about 0.5 s and the sparks fall with gravity.
-**E. Continuity:** Discipline's slot, size and glow stay identical to Clip 2.
-**F. Negative prompt:** *(Clip 1 list)* `+ fire engulfing the frame, smoke covering Discipline, gore, blood, Discipline changing colour, rain`
-**G. Previous connection:** start = last frame of Clip 4 with the rain removed.
+**D.** Locked off; slow, even snowfall.
+**E.** Same layout as F4; only the weather changes.
+**F.** Shared negative + `snow piling up, white ground, blizzard, rain`.
+**G.** Fade up from black at 35.0 s.
 
 ---
 
-### CLIP 6: 00:40–00:48 · Final, Discipline remains
-**B. Purpose:** the payoff. Consistency wins.
+### F6: 00:43.0–00:49.0 · DAY 365, part B (Extend F5; use 6 s)
+**B. Story purpose:** a clean plate for "STILL HERE." and "WHICH ONE ARE YOU?"
 
-**C. Flow prompt:**
+**C. Prompt:**
 ```
 [GLOBAL STYLE BLOCK]
 
-Start frame: DISCIPLINE hangs alone from the bar in the second position; the rest of the bar is empty; the background is deep black with the faint warm bokeh lights slowly returning. DISCIPLINE performs three slow, perfect pull-ups at exactly the same calm tempo as before, one every two seconds, straight body, controlled descent. On the last pull-up it holds with its chin above the bar, and its cool white glow swells gently and steadily, not a flash, to slightly brighter, softly lighting the bar and the empty rig around it. A few dust particles drift slowly through the light. End frame: DISCIPLINE holding at the top of the pull-up, glowing steadily, completely still.
+Continue exactly from the previous shot in the falling snow. DISCIPLINE and OBSESSION both keep doing pull-ups on the bar without leaving it: DISCIPLINE slow and steady, OBSESSION fast and relentless with tiny red sparks rising from its hands. MOTIVATION stays seated with its blue phone; grey ANGER stays seated with smoke slowly rising. Nothing else changes. The empty space above the bar stays clear. End frame: both figures on the bar, same layout.
 ```
-**D. Camera/animation:** locked. The glow swell is slow (about 1.5 s ease-in-out).
-**E. Continuity:** do not move Discipline to the centre; it stays in the 40% slot. (The empty slots are the visual point.)
-**F. Negative prompt:** *(Clip 1 list)* `+ other characters, ghosts of other characters, lens flare, god rays, camera push-in, Discipline moving to centre`
-**G. Previous connection:** start = last frame of Clip 5.
+**D.** Locked off. **E.** No one leaves the bar. **F.** Shared negative. **G.** Extend from F5. In the edit, fade to black at 48.3–49.0 s.
 
 ---
 
-### CLIP 7: 00:48–00:52 · End card plate (generate 8 s, use about 4 s)
-**B. Purpose:** a clean, quiet plate for the final question text.
+## 6. Scene-to-scene continuity
 
-**C. Flow prompt:**
-```
-[GLOBAL STYLE BLOCK]
-
-Start frame: DISCIPLINE holding its chin above the bar in the second position, glowing steadily. It slowly lowers itself into a still dead hang with arms straight and then stays completely motionless. The rig and background dim slightly so that DISCIPLINE's calm white glow is the brightest thing in the frame. Dust drifts very slowly. The upper area of the frame remains empty dark space. The final frame is a calm, still composition.
-```
-**D. Camera/animation:** locked; the clip is almost static.
-**E. Continuity:** same slot and glow as Clip 6.
-**F. Negative prompt:** *(Clip 1 list)* `+ any new movement, other figures, flashes`
-**G. Previous connection:** start = last frame of Clip 6.
-
----
-
-## 6. Scene-to-scene continuity instructions
-
-| Cut | Carry over (must match) | Changes allowed |
+| Cut | Must carry over | What changes |
 |---|---|---|
-| 1 → 2 | Dead-hang pose, slots, glow size, lower figures | none |
-| 2 → 3 | Slots, Discipline tempo | Background darkens about 10%; 2 lower figures removed |
-| 3 → 4 | Empty slot 1, three figures hanging | Rain added; more lower figures removed |
-| 4 → 5 | Empty slots 1 & 4, Discipline + Obsession | Rain removed; lower area empty |
-| 5 → 6 | Discipline alone in slot 2 | Bokeh returns softly |
-| 6 → 7 | Discipline pose at top of rep | Global dim |
+| F1 → F2 | Everything (Extend) | nothing |
+| F2 → F3 | Hidden by a black card, but keep the same layout and Motivation's sitting pose | nothing |
+| F3 → F4 | Grey smoking Anger in slot 4; Motivation in slot 1 | Discipline is back on the bar; Motivation gets a phone; rain is added |
+| F4 → F5 | Everything | rain → snow |
+| F5 → F6 | Everything (Extend) | nothing |
 
-**Practical tips**
-- Always export the **last frame** of the approved clip and feed it in as the next start frame. Do not rely on text descriptions alone.
-- Generate **3–4 variations** per clip and pick the one where slot positions and line weights match best.
-- If a figure drifts sideways, regenerate rather than fixing it in the edit, because the empty slots are part of the story.
-- Hide a small mismatch at each cut with the **DAY X** text flash and a 4–6 frame dip to black.
+Tips:
+- Every chapter boundary sits behind a black "DAYS LATER" card, so small mismatches between chapters are hidden. Within a chapter, always use Extend.
+- Generate 3–4 takes per clip. Reject any take where a figure changes slot, a head is hollow, or text appears.
+- If Flow can't hold Discipline's drop-rest-remount in one take, generate the rest beat as a separate 8 s clip and cut it in.
 
 ---
 
 ## 7. Text and counter editing guide
 
-> All values 🔍 VERIFY against the reference. Replace the placeholders with what you see; do **not** keep a number you cannot read in the original.
+All text is added in the editor. The positions below are for **1080×1920** (the reference ×1.5).
 
-### 7.1 Persistent elements
-| Element | Text | Position (1080×1920) | Style |
-|---|---|---|---|
-| Name labels | MOTIVATION · DISCIPLINE · OBSESSION · ANGER | y ≈ 400, centred on x = 216 / 432 / 648 / 864 | Condensed caps, 34–40 px, colour = character colour, +40 tracking, soft outer glow 6 px |
-| Rep counters | numbers | y ≈ 1170, same x centres | Bold condensed digits, 60–72 px, character colour |
+### 7.1 Persistent HUD (visible in every chapter; fades with the picture)
+| Element | Text | Position (centre) | Size | Colour |
+|---|---|---|---|---|
+| Title | DAY 1 / DAY 30 / DAY 100 / DAY 365 | x 540, y 175 | ≈ 98 px cap | `#EDEDED` + white glow |
+| Label 1 | MOTIVATION | x 165, y 292 | ≈ 27 px, +80 tracking | `#D0D0D0` |
+| Label 2 | DISCIPLINE | x 390, y 292 | same | `#D0D0D0` |
+| Label 3 | OBSESSION | x 615, y 292 | same | `#FF3B3B` |
+| Label 4 | ANGER | x 840, y 292 | same | `#FF8A1E` |
+| Numbers | counters | same x, y 355 | ≈ 60 px | white / white / `#FFB3B3` / `#FFC27A` + soft glow |
 
-**Names must fit:** "MOTIVATION" and "DISCIPLINE" are the widest. At 1080 w each slot is about 216 px wide, so 34–38 px Bebas fits. 🔍 If the reference stacks names or uses smaller text, follow it.
+### 7.2 Counter values (read from the frames)
+| Chapter | MOTIVATION | DISCIPLINE | OBSESSION | ANGER |
+|---|---|---|---|---|
+| DAY 1 start (0.5 s) | 4 | 3 | 7 | 17 |
+| DAY 1 end (10.3 s) | **8** (frozen from 2.6 s) | 14 | 34 | 98 |
+| DAY 30 start | 8 | 1,346 | 5,691 | 2,093 |
+| DAY 30 end | 8 | 1,351 | 5,705 | **2,140** (frozen from ≈16.3 s) |
+| DAY 100 start | 8 | 4,236 | 18,491 | 2,140 |
+| DAY 100 end | 8 | 4,242 | 18,508 | 2,140 |
+| DAY 365 start | 8 | 16,452 | 66,341 | 2,140 |
+| DAY 365 end | 8 | 16,458 | 66,357 (🔍 the last faded frame may show 66,358) | 2,140 |
 
-When a character drops out, its **name and counter fade to 25% opacity** (or turn grey with a strike-through). 🔍 Verify which the original does.
+Notable in-between values on Day 1 at 1 fps: Anger runs 17 → 30 → 42 → 53 → 64 → 72 → 80 → 87 → 92 → 95 → 97 → 98, so it slows down at the end of Day 1. Obsession runs 7 → 10 → 13 → 15 → 18 → 20 → 23 → 26 → 28 → 31 → 34. Discipline runs 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → 11 → 12 → 13 → 14.
 
-### 7.2 Text timeline
-| Time | Element | Animation |
-|---|---|---|
-| 00:00.5 | Title "MOTIVATION vs DISCIPLINE vs OBSESSION vs ANGER" 🔍 (if present) | Fade + 6 px rise, hold 2.5 s, fade out |
-| 00:03 | Name labels appear, left to right, 0.3 s apart (timed to glow ignitions) | Flicker-on (3 frames off/on) |
-| 00:07.5 | **DAY 1** | Hard cut in, scale 110%→100% over 6 frames, hold 1.5 s |
-| 00:08–00:16 | Counters tick up with each visible rep | +1 per rep, 2-frame scale pop 115% |
-| 00:16 | **DAY 30** | Same as DAY 1 + 4-frame dip to black before |
-| 00:19–00:21 | Motivation counter freezes at [12] 🔍 then fades to 25% | Opacity fade 0.5 s |
-| 00:24 | **DAY 100** | Same style |
-| 00:28–00:30 | Anger counter freezes at [__] 🔍, turns grey | Colour fade orange→grey 0.5 s |
-| 00:32 | **DAY 365** | Same style |
-| 00:37–00:38 | Obsession counter glitches (2–3 random-digit frames), freezes, fades | Glitch effect |
-| 00:40 | Discipline counter keeps ticking: final value [__] 🔍 | Final number glows brighter |
-| 00:48 | **"WHICH ONE ARE YOU?"** 🔍 | Typewriter or word-by-word, 70–90 px, white, centred y ≈ 330 |
-| 00:51 | Optional CTA ("Comment below" / follow) 🔍 only if in reference | Fade |
+**How to animate:**
+- Counters step **+1 per visible rep**, timed to the frame where the chin passes the bar. There is no rolling or odometer effect.
+- Anger's Day 1 counter runs faster than the visible reps can show, so just step it at the rates above.
+- On Day 30, Anger climbs 2,098 → 2,112 → 2,127 → 2,140 and then **freezes**.
+- Frozen counters do **not** change colour or dim; they simply stop.
+- **CapCut:** one text layer per value, cut on each rep (or duplicate and edit). **Premiere:** Essential Graphics text with Hold keyframes, or the Numbers effect with Hold interpolation and the comma format applied manually.
 
-### 7.3 Counters: how to animate
-- **CapCut:** Text → add a text layer per number value and cut on each rep (fastest, the most accurate to visible reps). Alternatively use a "Number counter" text template, retimed.
-- **Premiere Pro:** Essential Graphics text layer per counter. Use cuts per rep, or the **Numbers** effect (Effects → Generate → Numbers) keyframed. Turn on "Hold" interpolation so values step instead of rolling.
-- Sync each +1 to the frame where the figure's chin passes the bar.
+### 7.3 Captions
+Small bold condensed caps, ≈ 33 px at 1080 w, white with the coloured final word. Each fades in over about 0.3 s and fades out over about 0.3 s.
+
+| In → Out | Text | Speaker | Position (1080×1920, left edge or centre) | Coloured word |
+|---|---|---|---|---|
+| 4.3 → 8.7 | NOT **TODAY.** | Motivation | left x≈100, y≈1323 (just above its head) | TODAY. `#F2C94C` |
+| 7.0 → 10.3 | I'LL SHOW / THEM **ALL.** (2 lines, left-aligned) | Anger | left x≈755, y≈685 (line 1) and y≈730 (line 2), just above the bar over Anger | ALL. `#FF8A1E` |
+| 17.3 → 20.5 | IT'S NOT **FAIR.** | Anger | left x≈720, y≈1326 (above grey Anger) | FAIR. `#FF8A1E` |
+| 25.8 → 28.5 | IT'S **IMPOSSIBLE.** | Motivation | left x≈18, y≈1323 | IMPOSSIBLE. `#F2C94C` |
+| 36.2 → 39.8 | I'LL START **TOMORROW.** | Motivation | left x≈0–5, y≈1323 (touches the left edge; 🔍 it may slide in from the left) | TOMORROW. `#F2C94C` |
+| 39.5 → 42.0 | BURNED **OUT.** | Anger | left x≈720, y≈1326 | OUT. `#FF8A1E` |
+| 41.8 → 44.4 | STILL **HERE.** | Obsession | centred x≈615, y≈700 (above the bar, over Obsession) | HERE. `#FF3B3B` |
+| 44.6 → 49.0 | WHICH ONE ARE **YOU?** | — | centred x 540, y≈700; larger, ≈ 45 px | YOU? `#FF3B3B` |
+
+### 7.4 "DAYS LATER" cards
+- The text is "30 DAYS LATER", "100 DAYS LATER" and "365 DAYS LATER", centred (x 540, y 960) on pure black, in white wide-tracked caps at ≈ 39 px. A thin short underline (≈ 60 px wide, 2 px, grey) sits below the centre.
+- Timing per card: about 0.4 s fade-in, hold, about 0.4 s fade-out.
+  - Card 1: 10.8–13.3
+  - Card 2: 21.0–23.6
+  - Card 3: 32.0–35.0
 
 ---
 
 ## 8. Sound design guide
 
-> The original audio could not be heard, so this is a **recommended** design. 🔍 If the reference uses a specific music track or voiceover, match its mood and timing, and use licensed music only.
+### 8.1 What was measured in the original
+- **One continuous music track** runs for the whole 49 s. Nothing in the spectrum looks like a clear voiceover, and the captions read as text only. 🔍 Listen once to confirm.
+- **Loudness envelope** (mean level per 3 s window): −23 dB (0 s) → −21 (3 s) → −17 (6–9 s) → **−15 from 12 s onwards**, then flat, with a slight lift to −14 dB at 40–49 s.
+- So it is a **quiet, sparse build through Day 1** with a riser-like tonal element at about 7–11 s, a **drop into a full, dense section at ≈12.4 s** (during the "30 DAYS LATER" card), and a sustained full mix to the end. There is a short thinning at about 24.5 s (the Day 100 fade-up) and a small lift near the final question.
+- Regular sharp transients through the full section suggest a steady percussive beat.
+- The track **could not be identified**. Use licensed music with this shape.
 
-### 8.1 Music
-- **Mood:** dark, cinematic and minimal: sparse piano or felt-piano motif over a low sub pulse (≈70–80 BPM), building gradually. Search terms for licensed libraries (Epidemic Sound, Artlist, YouTube Audio Library): *"dark motivational piano"*, *"cinematic tension minimal"*, *"discipline ambient"*.
-- **Structure:** Day 1 is sparse; Day 30 adds strings; Day 100 adds percussion hits on Anger's flares; Day 365 rises to the peak; the Final strips back to solo piano; the End card ends on a single sustained note or silence.
+### 8.2 Music direction
+- Search a licensed library (Epidemic Sound, Artlist, YouTube Audio Library) for *"dark motivational build drop"*, *"cinematic trap piano"* or *"gym phonk intro build"*. Choose a track that can be cut so its **drop lands at 12.4 s**.
+- Target an integrated loudness of about **−14 LUFS**.
 
-### 8.2 SFX placement
-| Time | Sound | Notes |
-|---|---|---|
-| 00:00–00:01 | Low metallic shimmer / sweep | Bar highlight sweep |
-| 00:03–00:05 | 4 × soft "neon hum on" ticks | One per glow ignition, panned L→R |
-| 00:06 | Hands grabbing the metal bar (clank) + creak | Layer 4 grabs, slightly offset |
-| 00:08–00:16 | Subtle rep breaths / fabric whooshes, bar creaks | Keep low; Anger's reps get a metallic rattle |
-| each DAY card | Deep impact "boom" + short reverse swell before | Same sound every time = a motif |
-| 00:19–00:21 | Soft descending chime + airy particle sparkle | Motivation dissolve |
-| 00:22 → 00:31 | Light rain bed (−22 dB) | Day 100 only |
-| 00:26–00:28 | Fire whooshes on Anger's flares → crackle → low "thud" + ash hiss | Burnout |
-| 00:33–00:37 | Rising electrical whine / heat sizzle | Obsession overheating |
-| 00:37 | Spark burst + glass-like crack, then silence 0.5 s | Obsession falls |
-| 00:40–00:48 | Only Discipline's steady breath + single bar creak per rep | Minimal; let the music carry |
-| 00:48 | Soft low hit under the question | Then hold room tone |
-
-### 8.3 Mix
-- Target **−14 LUFS** integrated for Reels/Shorts/TikTok; true peak −1 dBTP.
-- Duck the music −4 dB under the DAY impacts.
+### 8.3 Suggested SFX (optional; the original mix is music-led)
+| Time | SFX |
+|---|---|
+| 2.6–2.9 | Light drop + soft thud (Motivation lands) |
+| 3.3 | Faint neon buzz on (Obsession turns red) |
+| 5.8 / 18.3 / 27.3 / 39.5 | Soft landing tap (Discipline rests); hand slap on the metal bar when it remounts |
+| 10.3 / 20.5 / 31.6 | Low whoosh into black |
+| 16.3 | Fire flare + ember crackle, then a thud |
+| 17–19 | Fading crackle → soft smoke hiss (loop low under Anger to the end) |
+| 23.6–31.6 | Rain bed, low (−24 dB) |
+| 35–49 | Gentle wind bed for the snow (−26 dB) |
+| 44.6 | Single low hit under "WHICH ONE ARE YOU?" |
 
 ---
 
-## 9. Final CapCut / Premiere Pro editing timeline
+## 9. CapCut / Premiere Pro editing timeline
 
-**Project:** 1080×1920, 30 fps (or 24 to match Flow output), Rec.709.
+**Sequence:** 1080×1920, 30 fps (the reference is 30 fps).
 
-| Track | 0–8 | 8–16 | 16–24 | 24–32 | 32–40 | 40–48 | 48–52 |
-|---|---|---|---|---|---|---|---|
-| V1 video | Clip 1 | Clip 2 | Clip 3 | Clip 4 | Clip 5 | Clip 6 | Clip 7 (trim 4 s) |
-| V2 overlay | — | — | dust overlay (screen, 20%) | rain overlay (optional, screen 15%) | heat-shimmer / spark overlay (optional) | — | — |
-| V3 text | Title, names | DAY 1, counters | DAY 30, counters | DAY 100 | DAY 365 | final counter | WHICH ONE ARE YOU? |
-| V4 grade | Global adjustment layer: crush blacks to `#07080A`, +10% glow (Gaussian blur copy, screen 30%), slight vignette, light film grain 3% |
-| A1 music | ─────────── one continuous track, build to 00:37, strip back at 00:40 ─────────── |
-| A2 SFX | per table 8.2 |
-| A3 ambience | dust room tone | | | rain | | | |
+| Time | V1 (picture) | V2 (HUD) | V3 (captions/cards) | Audio |
+|---|---|---|---|---|
+| 0.0–0.5 | F1 fade-in from black | HUD fades in with the picture | — | Music starts (quiet) |
+| 0.5–8.0 | F1 | DAY 1 + counters | NOT TODAY. (4.3), I'LL SHOW THEM ALL. (7.0) | Build |
+| 8.0–10.3 | F2 | DAY 1 | | Build |
+| 10.3–10.8 | Dip to black (all layers) | | | |
+| 10.8–13.3 | Black | — | 30 DAYS LATER card | **Drop at 12.4** |
+| 13.3–20.5 | F3 (fade-up 0.3 s) | DAY 30; Anger freezes at 2,140 | IT'S NOT FAIR. (17.3) | Full |
+| 20.5–21.0 | Dip to black | | | |
+| 21.0–23.6 | Black | | 100 DAYS LATER card | |
+| 23.6–31.6 | F4 | DAY 100 | IT'S IMPOSSIBLE. (25.8) | Full + rain |
+| 31.6–32.0 | Dip to black | | | |
+| 32.0–35.0 | Black | | 365 DAYS LATER card | |
+| 35.0–43.0 | F5 | DAY 365 | I'LL START TOMORROW. (36.2), BURNED OUT. (39.5), STILL HERE. (41.8) | Full + wind |
+| 43.0–48.3 | F6 | DAY 365 | WHICH ONE ARE YOU? (44.6) | Lift |
+| 48.3–49.0 | Fade everything to black | | | Music out |
 
-**Transitions between clips:** straight cuts, with a 4–6 frame dip to black at each DAY card. No sliding or zooming transitions.
-
-**Export:** H.264, 1080×1920, 15–20 Mbps VBR, AAC 320 kbps. Keep a ProRes master.
+- **Optional global grade:** crush blacks slightly and add a soft glow (duplicate layer, blur, Screen at 25%) so the neon matches the reference.
+- **Export:** H.264, 1080×1920, 30 fps, about 16 Mbps, AAC 320 kbps.
 
 ---
 
 ## 10. Quality-control checklist
 
-**Before generating**
-- [ ] Section 0 verification sheet filled in from the reference
-- [ ] Order of characters, counters and dropout order confirmed
-- [ ] The four character Ingredients built with identical skeleton and line weight
+**Picture**
+- [ ] Static camera in every clip
+- [ ] Filled white circle heads, the same line weight on all figures
+- [ ] Slot order M / D / O / A; nobody changes slot
+- [ ] Motivation sits from 2.6 s onward; it has a phone from Day 100
+- [ ] Obsession is white for its first ~3 s, then red-outlined; it never rests
+- [ ] Discipline rests (hands on hips) once in each chapter and always remounts
+- [ ] Anger falls at about 16.3 s, turns grey, and smokes until the end
+- [ ] Weather: clear → clear → rain → snow
+- [ ] No AI-generated text or numbers in any frame
 
-**After each clip**
-- [ ] 9:16 output, no camera movement
-- [ ] Each figure in its correct slot (20/40/60/80%) and the empty slots stay empty
-- [ ] Line thickness and head size match the previous clip
-- [ ] Colours correct (no red/orange swap, Motivation and Discipline distinguishable)
-- [ ] No text or numbers generated in the frame
-- [ ] Discipline tempo ≈ 1 rep / 2 s in every clip
-- [ ] The start frame matches the previous clip's end frame
+**Text**
+- [ ] Counter values match Section 7.2 exactly (commas included)
+- [ ] Motivation's counter frozen at 8 and Anger's at 2,140
+- [ ] Caption colours: yellow for Motivation, orange for Anger, red for Obsession and for the final "YOU?"
+- [ ] Discipline has **no** caption
+- [ ] The "DAYS LATER" cards sit on pure black, centred, with the thin underline
 
-**After the edit**
-- [ ] Every counter value matches the reference (no guessed numbers left in)
-- [ ] The text sits inside the safe zone (top 250 px and bottom 320 px clear of platform UI)
-- [ ] Every +1 is synced to the moment the chin passes the bar
-- [ ] SFX are aligned with on-screen events; music is licensed
+**Timing and sound**
+- [ ] Card and fade times within ±0.2 s of Section 1.2
+- [ ] Music drop lands at about 12.4 s
 - [ ] Loudness about −14 LUFS
-- [ ] Watched once on a phone, sound off: is the story still clear from the text alone?
-- [ ] Watched once with sound: do the DAY impacts land?
+- [ ] Final fade fully black at 49.0 s
